@@ -2,8 +2,4 @@ streamlit
 pandas
 scikit-learn
 joblib
-deepface
-tf-keras
 pillow
-opencv-python-headless
-easyocr
